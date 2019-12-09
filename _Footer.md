@@ -1,1 +1,0 @@
-En liten fot
